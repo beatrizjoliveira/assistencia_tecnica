@@ -64,9 +64,13 @@ Limites assumidos: as entidades têm getters e mais de duas variáveis de instâ
 
 [diagramas-classes.drawio](https://github.com/user-attachments/files/35712557/diagramas-classes.drawio)
 <img width="1650" height="760" alt="classes-4-command-factory" src="https://github.com/user-attachments/assets/8469cd65-2a9a-413e-902e-a23785e6eb40" />
+
 <img width="1650" height="760" alt="classes-4-command-factory" src="https://github.com/user-attachments/assets/9a6e4a0a-d53b-4290-96d5-1e6649aeb4e1" />
+
 <img width="1541" height="654" alt="diagramas-classes(3)-Classes 4 - Command e Factory Method drawio" src="https://github.com/user-attachments/assets/51cb9ef5-c575-44af-839f-faeffb615f61" />
+
 <img width="2161" height="920" alt="diagramas-classes-Classes 2 - Padroes drawio" src="https://github.com/user-attachments/assets/a9dbb76c-53c0-4037-ac26-f6897934fd3f" />
+
 <img width="1241" height="940" alt="diagramas-classes-Classes 1 - Dominio drawio" src="https://github.com/user-attachments/assets/1e70e6ac-6af6-4c69-a89c-e4e7a0e33488" />
 
 
